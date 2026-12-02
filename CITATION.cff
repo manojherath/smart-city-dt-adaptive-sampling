@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the associated paper."
+title: "Smart City Digital Twin: Adaptive Sampling Experiments"
+authors:
+  - family-names: Herath
+    given-names: Manoj
+preferred-citation:
+  type: conference-paper
+  title: "Smart City Digital Twins: A Modular and Adaptive Architecture for Real-Time Data-Driven Urban Management"
+  authors:
+    - {family-names: Herath, given-names: Manoj}
+    - {family-names: Alvi, given-names: Maira}
+    - {family-names: Minerva, given-names: Roberto}
+    - {family-names: Dutta, given-names: Hrishikesh}
+    - {family-names: Crespi, given-names: Noel}
+    - {family-names: Raza, given-names: Syed Mohsan}
+  year: 2024
+  collection-title: "2024 20th International Conference on Network and Service Management (CNSM)"
+  doi: 10.23919/CNSM62983.2024.10814627
